@@ -16,6 +16,8 @@ export const SITE = {
   email: 'sg.sodmun@gmail.com',
   phone: '+971 55 480 1227',
   phoneHref: 'tel:+971554801227',
+  phone2: '+971 58 598 0690',
+  phone2Href: 'tel:+971585980690',
   whatsapp: 'https://wa.me/971554801227',
   instagram: 'https://instagram.com/sod.mun',
   instagramHandle: '@sod.mun',

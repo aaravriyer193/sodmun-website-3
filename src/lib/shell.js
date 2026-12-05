@@ -103,6 +103,7 @@ function renderShell() {
         <div><h4>Contact</h4><ul>
           <li><a href="mailto:${SITE.email}">${SITE.email}</a></li>
           <li><a href="${SITE.phoneHref}">${SITE.phone}</a></li>
+          <li><a href="${SITE.phone2Href}">${SITE.phone2}</a></li>
           <li><a href="${SITE.instagram}" target="_blank" rel="noopener">Instagram</a></li>
           <li><a href="${SITE.linkedin}" target="_blank" rel="noopener">LinkedIn</a></li>
         </ul></div>

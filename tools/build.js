@@ -113,7 +113,7 @@ const ORG = {
   logo: { '@type': 'ImageObject', url: `${SITE_URL}/assets/brand/icon-512.png`, width: 512, height: 512 },
   image: `${SITE_URL}/assets/og/home.jpg`,
   email: SITE.email,
-  telephone: SITE.phone,
+  telephone: [SITE.phone, SITE.phone2],
   foundingLocation: { '@type': 'Place', name: 'Dubai, United Arab Emirates' },
   areaServed: [{ '@type': 'Place', name: 'Dubai' }, { '@type': 'Place', name: 'United Arab Emirates' }, { '@type': 'Place', name: 'MENA' }],
   sameAs: [SITE.instagram, SITE.linkedin, SITE.platform],
