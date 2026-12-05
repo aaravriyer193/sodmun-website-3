@@ -425,10 +425,10 @@ export const SCHEDULE = [
 /* ---------------- Applications ----------------
    Paste a form link into `url` to open a role; leave null to show “Opening soon”. */
 export const APPLICATIONS = [
-  { id: 'delegate', title: 'Delegate', kicker: 'Individuals', url: 'https://docs.google.com/forms/d/e/1FAIpQLScFsmD8l_F87Whkzq2DhXQZPK1uw1q8DiDt05NXvRKN22TKlg/viewform', status: 'Extended to 4 Dec',
-    text: 'Deadline extended to 4 December 2026. Represent a nation, a character or a newsroom in one of 20 committees, whatever your experience.' },
+  { id: 'delegate', title: 'Delegate', kicker: 'Individuals', url: null, closed: true,
+    text: 'Delegate applications for SODMUN V have closed. Already registered? Make sure you’ve submitted your proof of payment to confirm your spot.' },
   { id: 'delegation', title: 'School Delegation', kicker: 'Schools & clubs', url: null,
     text: 'Bring your school’s MUN club as a delegation. Faculty advisors get a single point of contact and coordinated committee allocations.' },
-  { id: 'admin', title: 'Admin', kicker: 'On the ground', url: 'https://forms.gle/UNmVDeP76iNa61Ht7',
-    text: 'Keep committees running on the day: runners, room support, registration and hospitality. Award-winning admins are recognised too.' },
+  { id: 'admin', title: 'Admin', kicker: 'On the ground', url: null, closed: true,
+    text: 'Admin applications for SODMUN V have closed. Thank you to everyone who applied to keep committees running on the day.' },
 ];

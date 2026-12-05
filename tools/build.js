@@ -82,7 +82,7 @@ const PAGES = [
   {
     file: 'applications.html', path: '/applications', page: 'applications', og: 'applications', crumb: 'Applications',
     title: 'Register | SODMUN V Delegate Registration',
-    desc: 'Deadline extended: SODMUN V delegate registration is open until 4 December 2026. Admin applications are open, and registered delegates can submit proof of payment.',
+    desc: 'Delegate and admin applications for SODMUN V have closed. Registered delegates can submit proof of payment to confirm their spot.',
     keywords: 'MUN registration Dubai, become a MUN delegate, MUN school delegation, MUN admin',
   },
   {
