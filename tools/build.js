@@ -64,7 +64,7 @@ const PAGES = [
   {
     file: 'partners.html', path: '/partners', page: 'partners', og: 'partners', crumb: 'Partners',
     title: 'Partners & Sponsors | SODMUN Dubai Model United Nations',
-    desc: 'The partners behind SODMUN, including Crimson Education and Proplr, and how your organisation can sponsor the largest teen-owned MUN in the world.',
+    desc: 'The partners behind SODMUN, including Crimson Education and Fulminare, and how your organisation can sponsor the largest teen-owned MUN in the world.',
     keywords: 'SODMUN partners, MUN sponsorship Dubai, sponsor a Model UN conference, student event sponsorship UAE',
   },
   {

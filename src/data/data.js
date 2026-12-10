@@ -328,10 +328,6 @@ export const PARTNERS = [
     blurb: 'A global leader in university admissions consulting. Founder Jamie Beaton, a graduate of Harvard, Stanford, Yale, Princeton and UPenn, gave a Day 3 keynote on admissions, leadership and academic excellence.',
   },
   {
-    tier: 'Chief Sponsor', name: 'Proplr', url: 'https://proplr.ae',
-    blurb: 'Official Community & Career Partner. 60% scholarships for award winners, 25% scholarships to its foundation programme for session attendees, and a Day 3 career development session with AI-powered guidance.',
-  },
-  {
     tier: 'Eco-Tech Sponsor', name: 'Reborn World', url: 'https://reborn-world.com',
     blurb: 'Championing sustainability through the circular economy, with eco-tech goodie bags for award-winning delegates and admins.',
   },
