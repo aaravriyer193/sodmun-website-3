@@ -22,11 +22,6 @@
       "permanent": true
     },
     {
-      "source": "/schedule",
-      "destination": "/",
-      "permanent": false
-    },
-    {
       "source": "/committee/:id",
       "destination": "/committees",
       "permanent": false
