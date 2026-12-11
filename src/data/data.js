@@ -74,7 +74,7 @@ export const COMMITTEES = [
   },
   {
     id: 'unsc', abbr: 'UNSC', name: 'United Nations Security Council', alt: 'Peace & Security',
-    type: 'traditional',
+    type: 'traditional', room: 'A027',
     agendas: [
       'Strengthening international mechanisms to protect essential civilian infrastructure and ensure humanitarian access in armed conflicts',
       'Addressing state-sponsored cyber threats and safeguarding critical infrastructure in the interest of international peace and security',
