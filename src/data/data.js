@@ -32,6 +32,7 @@ export const NAV = [
   { href: 'about.html', label: 'About' },
   { href: 'secretariat.html', label: 'Secretariat' },
   { href: 'committees.html', label: 'Committees' },
+  { href: 'schedule.html', label: 'Schedule' },
   { href: 'partners.html', label: 'Partners' },
   { href: 'contact.html', label: 'Contact' },
 ];
@@ -378,45 +379,6 @@ export const EDITIONS = [
   { n: 'V', title: 'SODMUN V', text: 'The next chapter, 11 to 13 December 2026 at Lycée Français International AFLEC, Oud Metha, Dubai.', img: null },
 ];
 
-/* ---------------- Schedule (provisional, modelled on SODMUN IV) ---------------- */
-export const SCHEDULE = [
-  {
-    day: 'Day 1', weekday: 'Friday', title: 'Opening',
-    items: [
-      ['2:00 – 3:00 PM', 'Registration', 'Reception'],
-      ['3:00 – 4:30 PM', 'Opening Ceremony', 'Auditorium'],
-      ['4:30 – 4:45 PM', 'Moving to committees', ''],
-      ['4:45 – 7:00 PM', 'Committee Session 1', 'Committee rooms'],
-      ['7:00 PM', 'Dispersal', 'Reception'],
-    ],
-  },
-  {
-    day: 'Day 2', weekday: 'Saturday', title: 'Debate',
-    items: [
-      ['8:30 – 9:00 AM', 'Registration', 'Reception'],
-      ['9:00 AM – 12:00 PM', 'Committee Session 2', 'Committee rooms'],
-      ['12:00 – 12:30 PM', 'Break · food provided', 'Canteen'],
-      ['12:30 – 3:00 PM', 'Committee Session 3', 'Committee rooms'],
-      ['3:00 – 4:00 PM', 'Lunch · food provided', 'Canteen'],
-      ['4:00 – 5:30 PM', 'Committee Session 4', 'Committee rooms'],
-      ['5:30 – 7:30 PM', 'Internal Socials', 'Foyer'],
-      ['6:30 – 9:00 PM', 'External Social Night', 'Off-site · buses provided'],
-    ],
-  },
-  {
-    day: 'Day 3', weekday: 'Sunday', title: 'Resolution',
-    items: [
-      ['9:30 – 10:00 AM', 'Registration', 'Reception'],
-      ['10:00 AM – 12:30 PM', 'Committee Session 5', 'Committee rooms'],
-      ['12:30 – 1:00 PM', 'Break', 'Canteen'],
-      ['1:00 – 3:00 PM', 'Committee Session 6', 'Committee rooms'],
-      ['3:00 – 4:00 PM', 'Lunch & partner sessions', 'Canteen · Auditorium'],
-      ['4:00 – 5:00 PM', 'Committee Session 7', 'Committee rooms'],
-      ['5:15 – 7:30 PM', 'Closing Ceremony & Awards', 'Auditorium'],
-      ['7:30 PM', 'Dispersal', 'Reception'],
-    ],
-  },
-];
 
 /* ---------------- Applications ----------------
    Paste a form link into `url` to open a role; leave null to show “Opening soon”. */
@@ -428,3 +390,66 @@ export const APPLICATIONS = [
   { id: 'admin', title: 'Admin', kicker: 'On the ground', url: null, closed: true,
     text: 'Admin applications for SODMUN V have closed. Thank you to everyone who applied to keep committees running on the day.' },
 ];
+
+/* ---------------- SODMUN V schedule (same as the platform's) ----------------
+   Times are 24-hour Gulf Standard Time; no `end` means "onwards".
+   place 'ROOM' means the committee's own room (see each committee's `room`). */
+export const BATCHES = {
+  1: ['ga1', 'ga2', 'unsc', 'unhrc', 'uncsw', 'iaea', 'ipc', 'twh', 'fcc', 'ukfc'],
+  2: ['ccpcj', 'unodc', 'unscjr', 'csc', 'doomsday', 'fifa', 'harrypotter', 'icc', 'es', 'f1'],
+};
+const S = (title, start, end, place) => ({ title, start, end, place });
+const DAY_1 = [
+  S('Registration', '14:30', '15:30', 'Reception'),
+  S('Opening Ceremony', '15:30', '17:00', 'Auditorium'),
+  S('Committee Session 1', '17:00', '19:00', 'ROOM'),
+  S('Dispersal', '19:00', null, 'Reception'),
+];
+export const SCHEDULE = {
+  1: [
+    { date: '2026-12-11', label: 'Day 1', sessions: DAY_1 },
+    { date: '2026-12-12', label: 'Day 2', sessions: [
+      S('Registration', '08:30', '09:00', 'Reception'),
+      S('Committee Session 2', '09:00', '12:00', 'ROOM'),
+      S('Break (food provided)', '12:00', '12:30', 'Dining Hall'),
+      S('Committee Session 3', '12:30', '15:00', 'ROOM'),
+      S('Lunch (food provided)', '15:00', '16:00', 'Dining Hall'),
+      S('Committee Session 4', '16:00', '17:30', 'ROOM'),
+      S('Socials', '17:30', '20:00', 'MPH'),
+      S('Dispersal', '20:00', null, 'Reception'),
+    ] },
+    { date: '2026-12-13', label: 'Day 3', sessions: [
+      S('Registration', '09:30', '10:00', 'Reception'),
+      S('Committee Session 5', '10:00', '12:00', 'ROOM'),
+      S('Break', '12:00', '12:30', 'Canteen'),
+      S('Committee Session 6', '12:30', '14:30', 'ROOM'),
+      S('Lunch', '14:30', '15:30', 'Canteen'),
+      S('Committee Session 7', '15:30', '17:00', 'ROOM'),
+      S('Closing Ceremony', '17:15', '19:30', 'Auditorium'),
+      S('Dispersal', '19:30', null, 'Reception'),
+    ] },
+  ],
+  2: [
+    { date: '2026-12-11', label: 'Day 1', sessions: DAY_1 },
+    { date: '2026-12-12', label: 'Day 2', sessions: [
+      S('Registration', '08:30', '09:00', 'Reception'),
+      S('Committee Session 2', '09:00', '12:30', 'ROOM'),
+      S('Break (food provided)', '12:30', '13:00', 'Dining Hall'),
+      S('Committee Session 3', '13:00', '15:30', 'ROOM'),
+      S('Lunch (food provided)', '15:30', '16:30', 'Dining Hall'),
+      S('Committee Session 4', '16:30', '17:30', 'ROOM'),
+      S('Internal Socials', '17:30', '20:00', 'MPH'),
+      S('Dispersal', '20:00', null, 'Reception'),
+    ] },
+    { date: '2026-12-13', label: 'Day 3', sessions: [
+      S('Registration', '09:30', '10:00', 'Reception'),
+      S('Committee Session 5', '10:00', '12:30', 'ROOM'),
+      S('Break', '12:30', '13:00', 'Canteen'),
+      S('Committee Session 6', '13:00', '15:00', 'ROOM'),
+      S('Lunch', '15:00', '16:00', 'Canteen'),
+      S('Committee Session 7', '16:00', '17:00', 'ROOM'),
+      S('Closing Ceremony', '17:15', '19:30', 'Auditorium'),
+      S('Dispersal', '19:30', null, 'Reception'),
+    ] },
+  ],
+};

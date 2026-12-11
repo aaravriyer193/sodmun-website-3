@@ -55,7 +55,7 @@ function renderShell() {
 
   const items = [
     { label: 'Conference', description: 'Who we are and what you will debate.', bgColor: '#0d1611', textColor: '#e3f5ea',
-      links: [{ label: 'About', href: 'about.html' }, { label: 'Secretariat', href: 'secretariat.html' }, { label: 'Committees', href: 'committees.html' }] },
+      links: [{ label: 'About', href: 'about.html' }, { label: 'Secretariat', href: 'secretariat.html' }, { label: 'Committees', href: 'committees.html' }, { label: 'Schedule', href: 'schedule.html' }] },
     { label: 'Take part', description: 'Delegates, chairs, schools and partners.', bgColor: '#122119', textColor: '#e3f5ea',
       links: [{ label: 'Register', href: 'applications.html' }, { label: 'Partners', href: 'partners.html' }, { label: 'Platform', href: 'platform.html' }] },
     { label: 'Contact', description: 'The Secretariat reads every message.', bgColor: '#183024', textColor: '#e3f5ea',
@@ -92,6 +92,7 @@ function renderShell() {
           <li><a href="about.html">About</a></li>
           <li><a href="secretariat.html">Secretariat</a></li>
           <li><a href="committees.html">Committees</a></li>
+          <li><a href="schedule.html">Schedule &amp; rooms</a></li>
           <li><a href="partners.html">Partners</a></li>
         </ul></div>
         <div><h4>Take part</h4><ul>

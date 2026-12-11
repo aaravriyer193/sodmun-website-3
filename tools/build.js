@@ -68,6 +68,12 @@ const PAGES = [
     keywords: 'SODMUN partners, MUN sponsorship Dubai, sponsor a Model UN conference, student event sponsorship UAE',
   },
   {
+    file: 'schedule.html', path: '/schedule', page: 'schedule', og: 'home', crumb: 'Schedule',
+    title: 'SODMUN V Schedule & Room Allocations | 11–13 December 2026',
+    desc: 'The SODMUN V timetable for all three days and every committee’s room at Lycée Français International AFLEC, Oud Metha, Dubai.',
+    keywords: 'SODMUN V schedule, SODMUN room allocations, MUN Dubai timetable, SODMUN committee rooms',
+  },
+  {
     file: 'contact.html', path: '/contact', page: 'contact', og: 'contact', crumb: 'Contact',
     title: 'Contact SODMUN | Model UN Conference in Dubai, UAE',
     desc: 'Contact the SODMUN Secretariat about committees, school delegations, partnerships or press. Email sg.sodmun@gmail.com or message us on WhatsApp.',
