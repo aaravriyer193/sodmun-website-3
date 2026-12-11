@@ -55,7 +55,7 @@ export const COMMITTEE_TYPES = {
 export const COMMITTEES = [
   {
     id: 'ga1', abbr: 'GA1', name: 'The First General Assembly', alt: 'Disarmament & International Security',
-    type: 'traditional',
+    type: 'traditional', room: 'A122',
     agendas: [
       'Addressing and regulating ghost guns and the additive manufacturing of arms to prevent the proliferation of illicit arms to non-state actors',
       'Assessing the legality, security implications and maritime jurisdictional frameworks surrounding the interdiction of unflagged and shadow-fleet tankers in international waters',
@@ -64,7 +64,7 @@ export const COMMITTEES = [
   },
   {
     id: 'ga2', abbr: 'GA2', name: 'The Second General Assembly', alt: 'Economic & Financial',
-    type: 'traditional',
+    type: 'traditional', room: 'A038',
     agendas: [
       'Combatting illicit financial flows (IFFs), with special emphasis on cross-border money laundering in developing economies',
       'Mitigating the impact of corporate profit shifting and money laundering on national tax revenues',
@@ -82,7 +82,7 @@ export const COMMITTEES = [
   },
   {
     id: 'unhrc', abbr: 'UNHRC', name: 'United Nations Human Rights Council', alt: 'Human Rights',
-    type: 'traditional',
+    type: 'traditional', room: 'A113',
     agendas: [
       'Evaluating the human rights implications of AI-driven state surveillance, biometric data collection and algorithmic privacy threats in the modern tech landscape',
       'Evaluating the effectiveness, transparency and accountability of international financial and humanitarian aid in regions of poverty and economic unrest',
@@ -91,7 +91,7 @@ export const COMMITTEES = [
   },
   {
     id: 'uncsw', abbr: 'UNCSW', name: 'United Nations Commission on the Status of Women', alt: 'Gender Equality',
-    type: 'traditional',
+    type: 'traditional', room: 'A120',
     agendas: [
       'Mitigating algorithmic bias in generative AI systems and protecting digital identity, voice autonomy and data for women in virtual environments',
       'Enhancing accountability for gender-based discrimination and harassment across workplaces',
@@ -100,7 +100,7 @@ export const COMMITTEES = [
   },
   {
     id: 'iaea', abbr: 'IAEA', name: 'International Atomic Energy Agency', alt: 'Nuclear Energy & Safeguards',
-    type: 'traditional', emblem: 'assets/brand/logo.png',
+    type: 'traditional', room: 'A118', emblem: 'assets/brand/logo.png',
     agendas: [
       'Strengthening cybersecurity frameworks to safeguard nuclear facilities against emerging digital threats and cyberattacks',
       'Reforming the global nuclear non-proliferation framework to address nuclear exceptionalism, unequal safeguards and the right to peaceful nuclear technology',
@@ -109,7 +109,7 @@ export const COMMITTEES = [
   },
   {
     id: 'ccpcj', abbr: 'CCPCJ', name: 'Commission on Crime Prevention and Criminal Justice', alt: 'Criminal Justice',
-    type: 'traditional',
+    type: 'traditional', room: 'A119',
     agendas: [
       'Prosecution and international judicial cooperation against trafficking for forced criminality in online scam compounds',
       'Establishing corporate criminal liability for financial institutions and virtual asset service providers that launder the proceeds of organised crime',
@@ -118,7 +118,7 @@ export const COMMITTEES = [
   },
   {
     id: 'ipc', abbr: 'IPC', name: 'International Press Corps', alt: 'Journalism',
-    type: 'traditional',
+    type: 'traditional', room: 'A137',
     agendas: [
       'Addressing the influence of the media on decision-making in matters of state and public affairs on society',
     ],
@@ -126,7 +126,7 @@ export const COMMITTEES = [
   },
   {
     id: 'unodc', abbr: 'UNODC Jr', name: 'United Nations Office on Drugs and Crime', alt: 'Drugs & Crime · Junior',
-    type: 'traditional',
+    type: 'traditional', room: 'A112',
     agendas: [
       'Addressing the role of artificial intelligence and synthetic digital identities in facilitating transnational fraud, identity theft and organised criminal activity',
       'Examining the effectiveness and fairness of judicial punishments for drug-related offences while balancing deterrence, rehabilitation and human rights',
@@ -135,7 +135,7 @@ export const COMMITTEES = [
   },
   {
     id: 'unscjr', abbr: 'UNSC Jr', name: 'Security Council Jr', alt: 'Peace & Security · Junior',
-    type: 'traditional', emblem: 'assets/committees/unsc.png',
+    type: 'traditional', room: 'A124', emblem: 'assets/committees/unsc.png',
     agendas: [
       'Addressing the implications of artificial intelligence on international peace and security',
       'Regulating the international arms trade to prevent regional conflicts',
@@ -144,61 +144,61 @@ export const COMMITTEES = [
   },
   {
     id: 'csc', abbr: 'CSC', name: 'Crisis Space Council', alt: 'Space Governance',
-    type: 'crisis',
+    type: 'crisis', room: 'A132',
     agendas: [], classified: true, // revealed at the conference
     about: 'CSC is a crisis committee focused on space governance and international cooperation beyond Earth. Delegates navigate space security, technological competition, and the future of space exploration in a rapidly evolving environment. The committee rewards adaptability, strategic thinking and decisive action under pressure.',
   },
   {
     id: 'twh', abbr: 'TWH', name: 'The White House', alt: 'Executive Cabinet',
-    type: 'crisis',
+    type: 'crisis', room: 'A130',
     agendas: [], classified: true, // revealed at the conference
     about: 'The White House places delegates inside the executive branch of the United States. As senior officials, they advise, manoeuvre and act as domestic and international crises land on the President’s desk.',
   },
   {
     id: 'doomsday', abbr: 'Doomsday', name: 'Doomsday', alt: 'Catastrophe Crisis',
-    type: 'crisis', emblem: 'assets/brand/logo.png',
+    type: 'crisis', room: 'A123', emblem: 'assets/brand/logo.png',
     agendas: [], classified: true, // revealed at the conference
     about: 'A crisis committee built around a catastrophe in motion. Delegates respond to developments as the scenario unfolds, and the full brief is released with the background guides.',
   },
   {
     id: 'fcc', abbr: 'FCC', name: 'Futuristic Crisis Committee', alt: 'Future Governance',
-    type: 'crisis',
+    type: 'crisis', room: 'A131',
     agendas: [], classified: true, // revealed at the conference
     about: 'FCC is a fast-paced crisis committee set in a rapidly evolving future. Delegates respond to governance breakdowns, technological disruptions and international crises while adapting to constant developments. It emphasises creativity, adaptability and strategic problem-solving under pressure.',
   },
   {
     id: 'fifa', abbr: 'FIFA', name: 'Fédération Internationale de Football Association', alt: 'Football Governance',
-    type: 'crisis',
+    type: 'crisis', room: 'A142',
     agendas: [], classified: true, // revealed at the conference
     about: 'The FIFA committee simulates the global governance of football and the challenges the sport faces internationally. Delegates discuss tournament organisation, financial regulation, ethical controversies and the development of football worldwide, combining sports administration with crisis-oriented debate.',
   },
   {
     id: 'harrypotter', abbr: 'Harry Potter', name: 'Harry Potter', alt: 'Magical Crisis',
-    type: 'crisis',
+    type: 'crisis', room: 'A129',
     agendas: [], classified: true, // revealed at the conference
     about: 'A crisis committee set in the world of Harry Potter. Delegates take on the roles of witches, wizards and magical officials, responding to a crisis as it unfolds. Expect secret alliances, shifting loyalties and decisions with consequences on both sides of the wand.',
   },
   {
     id: 'icc', abbr: 'ICC', name: 'International Cricket Council', alt: 'Cricket Governance',
-    type: 'special', emblem: 'assets/brand/logo.png',
+    type: 'special', room: 'A136', emblem: 'assets/brand/logo.png',
     agendas: [], classified: true, // revealed at the conference
     about: 'The International Cricket Council is the global governing body of cricket. It oversees the rules and integrity of the sport, runs international tournaments such as the ICC Cricket World Cup, and works with its member boards to grow the game worldwide.',
   },
   {
     id: 'es', abbr: 'ES', name: 'Entrepreneurship Summit', alt: 'Business Case Competition',
-    type: 'special', emblem: 'assets/brand/logo.png',
+    type: 'special', room: 'A133', emblem: 'assets/brand/logo.png',
     agendas: [], classified: true, // revealed at the conference
     about: 'The Entrepreneurship Summit is a business case competition. Teams analyse a real-world business case, build a strategy and pitch their solution to a panel of judges.',
   },
   {
     id: 'f1', abbr: 'F1', name: 'Formula 1', alt: 'Motorsport Governance',
-    type: 'special',
+    type: 'special', room: 'A121',
     agendas: [], classified: true, // revealed at the conference
     about: 'The Formula 1 committee focuses on the governance, politics and commercial side of motorsport. Delegates deal with technical regulations, team rivalries, championship management and crises within the sport, combining strategic negotiation with fast-paced updates.',
   },
   {
     id: 'ukfc', abbr: 'UKFC', name: 'United Kingdom Foreign Court', alt: 'Legal Advocacy',
-    type: 'special',
+    type: 'special', room: 'A028',
     agendas: [], classified: true, // revealed at the conference
     about: 'UKFC is a specialised legal committee built around courtroom-style competition and legal reasoning. Delegates participate in teams and argue across criminal, family, tort and corporate law. The focus is analytical thinking, structured argumentation and legal interpretation rather than traditional diplomatic debate, making it ideal for delegates interested in law and advocacy.',
   },

@@ -27,6 +27,7 @@ start(() => {
       <div><dt>Committee</dt><dd>${esc(c.name)}</dd></div>
       <div><dt>Focus</dt><dd>${esc(c.alt)}</dd></div>
       <div><dt>Format</dt><dd>${COMMITTEE_TYPES[c.type]}</dd></div>
+      ${c.room ? `<div><dt>Room</dt><dd>${esc(c.room)}</dd></div>` : ''}
     </dl>
     <div class="cd-main">
       <span class="label">${c.classified || c.agendas.length === 1 ? 'Agenda' : isCrisis ? 'Format' : 'Agendas'}</span>
